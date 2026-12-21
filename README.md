@@ -60,6 +60,7 @@ If you want to add your project, open a PR. Projects with some traction will be 
 - [kokoro-ios](https://github.com/mlalma/kokoro-ios): Kokoro TTS for iOS and macOSX
 - [nanospeech](https://github.com/lucasnewman/nanospeech): A simple, hackable text-to-speech system in PyTorch and MLX
 - [whisply](https://github.com/tsmdt/whisply): 💬 Fast, cross-platform CLI and GUI for batch transcription, translation, speaker annotation and subtitle generation using OpenAI’s Whisper on CPU, Nvidia GPU and Apple MLX.
+- [AudioSmith](https://actnow.dev/audiosmith): Free, open-source native macOS studio for offline text-to-speech, voice design, and voice cloning on Apple Silicon ([GitHub](https://github.com/hehehai/AudioSmith))
 
 ## Vision & Multimodal
 
