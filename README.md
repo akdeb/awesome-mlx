@@ -48,7 +48,7 @@ If you want to add your project, open a PR. Projects with some traction will be 
 - [anubis-oss](https://github.com/uncSoft/anubis-oss): Local LLM Testing & Benchmarking for Apple Silicon
 - [llamactl](https://github.com/lordmathis/llamactl): Unified management and routing for llama.cpp, MLX and vLLM models with web dashboard.
 - [mlx_sharding](https://github.com/mzbac/mlx_sharding): Distributed Inference for mlx LLm
-- [GPU Pipeline](https://github.com/allengeer/gpupipeline): Shares an inference queue across Mac apps using MLX and llama.cpp, scheduling requests to reduce model reloads.
+- [GPU Pipeline](https://github.com/cogforce/gpupipeline): Shares an inference queue across Mac apps using MLX and llama.cpp, scheduling requests to reduce model reloads.
 
 ## Audio & Speech
 
